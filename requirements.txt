@@ -1,0 +1,20 @@
+# Dependências do Bot Assistente Telegram
+# Python 3.10+
+
+# Telegram Bot API (versão 20+ com async/await)
+python-telegram-bot>=20.0
+
+# Agendador de tarefas assíncrono
+APScheduler>=3.10
+
+# HTTP assíncrono para chamadas à API
+aiohttp>=3.8
+
+# SQLite assíncrono
+aiosqlite>=0.19
+
+# Variáveis de ambiente
+python-dotenv>=1.0
+
+# Timezone
+pytz>=2023.3

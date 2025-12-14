@@ -1,0 +1,94 @@
+2025-12-14 14:48:12 - bot - INFO - ==================================================
+2025-12-14 14:48:12 - bot - INFO - Iniciando Bot Assistente Telegram
+2025-12-14 14:48:12 - bot - INFO - ==================================================
+2025-12-14 14:48:12 - bot - INFO - Configurações validadas
+2025-12-14 14:48:12 - bot - INFO - Handlers configurados
+2025-12-14 14:48:12 - bot - INFO - Iniciando polling...
+2025-12-14 14:48:13 - telegram.ext - ERROR - Network Retry Loop (Bootstrap Initialize Application): Invalid token. Aborting retry loop.
+Traceback (most recent call last):
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/_bot.py", line 854, in initialize
+    await self.get_me()
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 1999, in get_me
+    return await super().get_me(
+           ^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/_bot.py", line 985, in get_me
+    result = await self._post(
+             ^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/_bot.py", line 703, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/_bot.py", line 732, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/request/_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/request/_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.InvalidToken: Not Found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/ext/_utils/networkloop.py", line 134, in network_retry_loop
+    await do_action()
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/ext/_utils/networkloop.py", line 109, in do_action
+    await action_cb()
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/ext/_application.py", line 489, in initialize
+    await self.bot.initialize()
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/ext/_extbot.py", line 318, in initialize
+    await super().initialize()
+  File "/home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/venv/lib/python3.13/site-packages/telegram/_bot.py", line 856, in initialize
+    raise InvalidToken(f"The token `{self._token}` was rejected by the server.") from exc
+telegram.error.InvalidToken: The token `seu_token_aqui` was rejected by the server.
+2025-12-14 14:48:13 - bot - INFO - Encerrando bot...
+2025-12-14 14:48:13 - bot - INFO - Bot encerrado com sucesso!
+2025-12-14 14:50:06 - bot - INFO - ==================================================
+2025-12-14 14:50:06 - bot - INFO - Iniciando Bot Assistente Telegram
+2025-12-14 14:50:06 - bot - INFO - ==================================================
+2025-12-14 14:50:06 - bot - INFO - Configurações validadas
+2025-12-14 14:50:06 - bot - INFO - Handlers configurados
+2025-12-14 14:50:06 - bot - INFO - Iniciando polling...
+2025-12-14 14:50:07 - bot - INFO - Inicializando componentes do bot...
+2025-12-14 14:50:07 - bot - INFO - Banco de dados conectado
+2025-12-14 14:50:07 - bot - INFO - Iniciando agendador de tarefas...
+2025-12-14 14:50:07 - bot - INFO - Briefing matinal agendado para 07:00
+2025-12-14 14:50:07 - bot - INFO - Lembrete de remédio agendado para 07:30
+2025-12-14 14:50:07 - bot - INFO - Atualização de clima agendada a cada 60 minutos
+2025-12-14 14:50:07 - bot - INFO - Agendador iniciado com sucesso!
+2025-12-14 14:50:07 - bot - INFO - Bot inicializado com sucesso!
+2025-12-14 14:50:59 - bot - INFO - Mensagem de texto de 6947364460: Oi
+2025-12-14 14:51:09 - bot - INFO - Comando /clima recebido de 6947364460
+2025-12-14 14:51:20 - bot - INFO - Comando /roupa recebido de 6947364460
+2025-12-14 14:51:41 - bot - INFO - Comando /tarot recebido de 6947364460
+2025-12-14 14:51:41 - tarot - INFO - Carregando cartas de tarot de: /home/bastet/.gemini/antigravity/scratch/agent/telegram-bot-assistente/data/TAROT - TODAS.csv
+2025-12-14 14:51:41 - tarot - INFO - Carregadas 78 cartas de tarot
+2025-12-14 14:51:59 - bot - INFO - Comando /ajuda recebido de 6947364460
+2025-12-14 14:52:12 - bot - INFO - Comando /config recebido de 6947364460
+2025-12-14 14:52:48 - bot - INFO - Config callback: config_saida
+2025-12-14 14:53:01 - bot - INFO - Mensagem de texto de 6947364460: 8:00
+2025-12-14 14:53:10 - bot - INFO - Mensagem de texto de 6947364460: 08:00
+2025-12-14 15:01:56 - bot - INFO - Encerrando bot...
+2025-12-14 15:01:56 - bot - INFO - Parando agendador...
+2025-12-14 15:01:56 - bot - INFO - Bot encerrado com sucesso!
